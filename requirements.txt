@@ -1,0 +1,10 @@
+pandas
+pyarrow
+duckdb
+scikit-learn
+xgboost
+requests
+tenacity
+matplotlib
+pytest>=8.0,<9
+ruff
