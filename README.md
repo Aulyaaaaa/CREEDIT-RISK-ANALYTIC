@@ -24,8 +24,6 @@ Pipeline data end-to-end untuk menganalisis risiko gagal bayar pinjaman. Pipelin
 | Nama dataset | Credit Risk Dataset |
 | Sumber | https://www.kaggle.com/datasets/laotse/credit-risk-dataset |
 | Penerbit / pengunggah | laotse (Kaggle) |
-| Lisensi | [isi sesuai halaman Kaggle, bagian License] |
-| Tanggal akses | [isi tanggal kamu mengunduh] |
 | Unit observasi | 1 baris = 1 pengajuan pinjaman |
 | Jumlah data mentah | 32.581 baris, 12 kolom |
 | Variabel target | `loan_status` (1 = gagal bayar, 0 = tidak) |
